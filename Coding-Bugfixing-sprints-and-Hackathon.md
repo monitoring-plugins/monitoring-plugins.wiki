@@ -8,3 +8,7 @@ The primary focus is actual reviewing and integrating:
 * [open Issues not imported from SF.net](https://github.com/monitoring-plugins/monitoring-plugins/issues?q=is%3Aopen+is%3Aissue+-label%3Aimport+)
 * [open Issues imported from SF.net BUT labeled `debian`](https://github.com/monitoring-plugins/monitoring-plugins/issues?q=is%3Aopen+label%3Adebian+label%3Aimport)
 * [open Issues imported from SF.net BUT labeled `ubuntu`](https://github.com/monitoring-plugins/monitoring-plugins/issues?q=is%3Aopen+label%3Aubuntu+label%3Aimport)
+
+Done so far:
+
+* Uploaded new Nagios::Plugin Perl module to CPAN which deprecates it in favour of Monitoring::Plugin.
