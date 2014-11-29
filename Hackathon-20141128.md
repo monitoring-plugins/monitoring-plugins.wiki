@@ -10,3 +10,5 @@ The primary focus was actual reviewing and integrating:
 Done so far:
 
 * Uploaded new Nagios::Plugin Perl module to CPAN which deprecates it in favour of Monitoring::Plugin.
+* PR: [1163](https://github.com/monitoring-plugins/monitoring-plugins/pull/1163), [1235](https://github.com/monitoring-plugins/monitoring-plugins/pull/1235), [1253] (https://github.com/monitoring-plugins/monitoring-plugins/pull/1253), [1268] (https://github.com/monitoring-plugins/monitoring-plugins/pull/1268), [1232](https://github.com/monitoring-plugins/monitoring-plugins/pull/1232), [1288](https://github.com/monitoring-plugins/monitoring-plugins/pull/1288), [1290](https://github.com/monitoring-plugins/monitoring-plugins/pull/1290), [1300](https://github.com/monitoring-plugins/monitoring-plugins/pull/1300), [1304](https://github.com/monitoring-plugins/monitoring-plugins/pull/1304)
+* Issue: [1013](https://github.com/monitoring-plugins/monitoring-plugins/issues/1013), [1025] (https://github.com/monitoring-plugins/monitoring-plugins/issues/1025)
