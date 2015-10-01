@@ -9,4 +9,6 @@ The primary focus is still reviewing and integrating:
 * [open Issues imported from SF.net BUT labeled `debian`](https://github.com/monitoring-plugins/monitoring-plugins/issues?q=is%3Aopen+label%3Adebian+label%3Aimport)
 * [open Issues imported from SF.net BUT labeled `ubuntu`](https://github.com/monitoring-plugins/monitoring-plugins/issues?q=is%3Aopen+label%3Aubuntu+label%3Aimport)
 
+The **next** [session](https://github.com/monitoring-plugins/monitoring-plugins/wiki/Hackathon-20151002) will take place on [Friday, 2nd Oct 2015, 10 o`clock CEST](http://www.timeanddate.com/worldclock/fixedtime.html?msg=Monitoring+Plugins+Bug+Squashing+Sprint&iso=20151002T10&p1=2826).
+  
 The **last** [session](https://github.com/monitoring-plugins/monitoring-plugins/wiki/Hackathon-20141128) has taken place on [Friday, 28th Nov 2014, 10 o`clock CET](http://www.timeanddate.com/worldclock/converted.html?iso=20141128T10&p1=37).
