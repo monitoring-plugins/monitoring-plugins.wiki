@@ -1,4 +1,4 @@
-This [session](https://www.monitoring-plugins.org/archive/devel/2015-September/010059.html) starts on [Friday, 2nd Oct 2015, 10 o`clock CEST](http://www.timeanddate.com/worldclock/fixedtime.html?msg=Monitoring+Plugins+Bug+Squashing+Sprint&iso=20151002T10&p1=2826).
+This [session](https://www.monitoring-plugins.org/archive/devel/2015-September/010059.html) starts on [Friday, 2nd Oct 2015, 10 o`clock CEST](http://www.timeanddate.com/worldclock/fixedtime.html?msg=Monitoring+Plugins+Bug+Squashing+Sprint&iso=20151002T10&p1=2826). Join us at the [IRC](http://en.wikipedia.org/wiki/Internet_Relay_Chat) channel `#monitoring-plugins` on the [Freenode](https://freenode.net/) network.
 
 The primary focus is actual reviewing and integrating:
 
