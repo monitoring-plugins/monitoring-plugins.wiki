@@ -1,0 +1,13 @@
+This [session](https://www.monitoring-plugins.org/archive/devel/2015-September/010059.html) starts on [Friday, 2nd Oct 2015, 10 o`clock CEST](http://www.timeanddate.com/worldclock/fixedtime.html?msg=Monitoring+Plugins+Bug+Squashing+Sprint&iso=20151002T10&p1=2826).
+
+The primary focus is actual reviewing and integrating:
+
+* [Fixing bugs targeted for 2.1.2](https://github.com/monitoring-plugins/monitoring-plugins/milestones/2.1.2)
+* [Issues tagged 'squash'](https://github.com/monitoring-plugins/monitoring-plugins/labels/squash)
+* [Fixing issues targeted to next major version 2.2](https://github.com/monitoring-plugins/monitoring-plugins/milestones/2.2)
+* [pending Pull Requests](https://github.com/monitoring-plugins/monitoring-plugins/pulls)
+
+
+Done so far:
+
+* 
