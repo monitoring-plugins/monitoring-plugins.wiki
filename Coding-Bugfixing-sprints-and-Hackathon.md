@@ -1,9 +1,10 @@
-If you want to join a collaborative coding and bugfixing session, please join the [IRC](http://en.wikipedia.org/wiki/Internet_Relay_Chat) channel `#monitoring-plugins` on the [Freenode](https://freenode.net/) network. The primary work is coordinated there.
+If you want to join a collaborative coding and bugfixing session, please join the [IRC](http://en.wikipedia.org/wiki/Internet_Relay_Chat) channel `#monitoring-plugins` on the [Freenode](https://freenode.net/) network. The primary work is coordinated there.
 
 Further sessions may take place.
 
 The primary focus is still reviewing and integrating:
 
+* hackathon specific goals 
 * [pending Pull Requests](https://github.com/monitoring-plugins/monitoring-plugins/pulls)
 * [Issues tagged 'squash'](https://github.com/monitoring-plugins/monitoring-plugins/labels/squash)
 
