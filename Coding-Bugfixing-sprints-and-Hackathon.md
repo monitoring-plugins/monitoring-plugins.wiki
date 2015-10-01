@@ -5,9 +5,7 @@ Further sessions may take place.
 The primary focus is still reviewing and integrating:
 
 * [pending Pull Requests](https://github.com/monitoring-plugins/monitoring-plugins/pulls)
-* [open Issues not imported from SF.net](https://github.com/monitoring-plugins/monitoring-plugins/issues?q=is%3Aopen+is%3Aissue+-label%3Aimport+)
-* [open Issues imported from SF.net BUT labeled `debian`](https://github.com/monitoring-plugins/monitoring-plugins/issues?q=is%3Aopen+label%3Adebian+label%3Aimport)
-* [open Issues imported from SF.net BUT labeled `ubuntu`](https://github.com/monitoring-plugins/monitoring-plugins/issues?q=is%3Aopen+label%3Aubuntu+label%3Aimport)
+* [Issues tagged 'squash'](https://github.com/monitoring-plugins/monitoring-plugins/labels/squash)
 
 The **next** [session](https://github.com/monitoring-plugins/monitoring-plugins/wiki/Hackathon-20151002) will take place on [Friday, 2nd Oct 2015, 10 o`clock CEST](http://www.timeanddate.com/worldclock/fixedtime.html?msg=Monitoring+Plugins+Bug+Squashing+Sprint&iso=20151002T10&p1=2826).
   
