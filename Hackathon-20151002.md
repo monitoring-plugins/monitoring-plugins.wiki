@@ -11,3 +11,4 @@ The primary focus is actual reviewing and integrating:
 Done so far:
 
 * Fixed (http) tests on [travis CI](https://travis-ci.org/monitoring-plugins/monitoring-plugins)
+* PRs: #1343, #1345, #1173
