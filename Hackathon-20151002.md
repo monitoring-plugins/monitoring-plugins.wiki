@@ -2,7 +2,6 @@ This [session](https://www.monitoring-plugins.org/archive/devel/2015-September/0
 
 The primary focus is actual reviewing and integrating:
 
-* Fixing tests on [travis CI](https://travis-ci.org/monitoring-plugins/monitoring-plugins)
 * [Fixing bugs targeted for 2.1.2](https://github.com/monitoring-plugins/monitoring-plugins/milestones/2.1.2)
 * [Issues tagged 'squash'](https://github.com/monitoring-plugins/monitoring-plugins/labels/squash)
 * [Fixing issues targeted to next major version 2.2](https://github.com/monitoring-plugins/monitoring-plugins/milestones/2.2)
@@ -11,4 +10,4 @@ The primary focus is actual reviewing and integrating:
 
 Done so far:
 
-* 
+* Fixed (http) tests on [travis CI](https://travis-ci.org/monitoring-plugins/monitoring-plugins)
