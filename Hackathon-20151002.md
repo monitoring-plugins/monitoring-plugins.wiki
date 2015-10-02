@@ -12,3 +12,4 @@ Done so far:
 
 * Fixed (http) tests on [travis CI](https://travis-ci.org/monitoring-plugins/monitoring-plugins)
 * PRs: [#1343](https://github.com/monitoring-plugins/monitoring-plugins/pull/1343), [#1345](https://github.com/monitoring-plugins/monitoring-plugins/pull/1345), [#1173](https://github.com/monitoring-plugins/monitoring-plugins/pull/1173)
+* Issues: #1029
