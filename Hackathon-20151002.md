@@ -11,5 +11,5 @@ The primary focus is actual reviewing and integrating:
 Done so far:
 
 * Fixed (http) tests on [travis CI](https://travis-ci.org/monitoring-plugins/monitoring-plugins)
-* PRs: [#1343](https://github.com/monitoring-plugins/monitoring-plugins/pull/1343), [#1345](https://github.com/monitoring-plugins/monitoring-plugins/pull/1345), [#1173](https://github.com/monitoring-plugins/monitoring-plugins/pull/1173), [#1330] (https://github.com/monitoring-plugins/monitoring-plugins/pull/1330), [#1360](https://github.com/monitoring-plugins/monitoring-plugins/pull/1360)
+* PRs: [#1343](https://github.com/monitoring-plugins/monitoring-plugins/pull/1343), [#1345](https://github.com/monitoring-plugins/monitoring-plugins/pull/1345), [#1173](https://github.com/monitoring-plugins/monitoring-plugins/pull/1173), [#1330] (https://github.com/monitoring-plugins/monitoring-plugins/pull/1330), [#1360](https://github.com/monitoring-plugins/monitoring-plugins/pull/1360), [#1349](https://github.com/monitoring-plugins/monitoring-plugins/pull/1349), [#1315](https://github.com/monitoring-plugins/monitoring-plugins/pull/1315)
 * Issues: #1029
