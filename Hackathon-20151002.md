@@ -2,8 +2,9 @@ This [session](https://www.monitoring-plugins.org/archive/devel/2015-September/0
 
 The primary focus is actual reviewing and integrating:
 
-* [Fixing issues targeted for 2.1.2](https://github.com/monitoring-plugins/monitoring-plugins/milestones/2.1.2)
 * [Fixing issues targeted for 2.1.2 AND tagged 'squash'](https://github.com/monitoring-plugins/monitoring-plugins/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3Asquash+milestone%3A2.1.2)
+* [Fixing issues targeted for 2.1.2](https://github.com/monitoring-plugins/monitoring-plugins/milestones/2.1.2)
+* [Fixing issues targeted for 2.2 AND tagged 'squash'](https://github.com/monitoring-plugins/monitoring-plugins/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3Asquash+milestone%3A2.2)
 * [Issues tagged 'squash'](https://github.com/monitoring-plugins/monitoring-plugins/labels/squash)
 * [Fixing issues targeted to next major version 2.2](https://github.com/monitoring-plugins/monitoring-plugins/milestones/2.2)
 * [pending Pull Requests](https://github.com/monitoring-plugins/monitoring-plugins/pulls)
