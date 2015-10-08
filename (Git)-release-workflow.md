@@ -4,7 +4,7 @@
 - maint 
    - the recent stable release, with cherry-picked bugfixes from maint, which are qualified for the next point release
 
-## RullRequests
+## Pull Requests
 - based against master
 
 ## Releases
