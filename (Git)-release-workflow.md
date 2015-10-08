@@ -1,0 +1,12 @@
+## Branches
+- master (default)
+   - there happens recent development
+- maint 
+   - the recent stable release, with cherry-picked bugfixes from maint, which are qualified for the next point release
+
+## RullRequests
+- based against master
+
+## Releases
+- New major releases (X.Y) are released from master branch
+- New point releases (X.Y.Z) are released from maint branch
