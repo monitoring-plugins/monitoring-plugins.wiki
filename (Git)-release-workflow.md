@@ -2,7 +2,7 @@
 - master (default)
    - there happens recent development
 - maint-X.Y
-   - the recent stable release, with cherry-picked bugfixes from maint, which are qualified for the next point release
+   - the recent stable release, with cherry-picked bugfixes from master, which are qualified for the next point release
 
 ## Pull Requests
 - based against master
