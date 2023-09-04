@@ -1,7 +1,5 @@
 If you want to join a collaborative coding and bugfixing session, please join the [IRC](http://en.wikipedia.org/wiki/Internet_Relay_Chat) channel `#monitoring-plugins` on the [libera](https://libera.chat/) network. The primary work is coordinated there.
 
-Further sessions may take place.
-
 The primary focus is still reviewing and integrating:
 
 * hackathon specific goals 
