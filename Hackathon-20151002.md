@@ -1,6 +1,4 @@
-This [session](https://www.monitoring-plugins.org/archive/devel/2015-September/010059.html) starts on [Friday, 2nd Oct 2015, 10 o'clock  CEST](http://www.timeanddate.com/worldclock/fixedtime.html?msg=Monitoring+Plugins+Bug+Squashing+Sprint&iso=20151002T10&p1=2826). Join us at the [IRC](http://en.wikipedia.org/wiki/Internet_Relay_Chat) channel `#monitoring-plugins` on the [Freenode](https://freenode.net/) network.
-
-The primary focus is actual reviewing and integrating:
+The primary focus was actual reviewing and integrating:
 
 * [Fixing issues targeted for 2.1.2 AND tagged 'squash'](https://github.com/monitoring-plugins/monitoring-plugins/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3Asquash+milestone%3A2.1.2)
 * [Fixing issues targeted for 2.1.2](https://github.com/monitoring-plugins/monitoring-plugins/milestones/2.1.2)
